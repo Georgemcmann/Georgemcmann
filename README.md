@@ -1,16 +1,38 @@
-## Hi there 👋
+👋 Hi, I’m George
 
-<!--
-**Georgemcmann/Georgemcmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack developer in progress — building across frontend and backend with a focus on creating clean, scalable, and user-friendly applications.
 
-Here are some ideas to get you started:
+🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Frontend: React, JavaScript,Typescript,Next.js
+* Backend: Node.js, Express
+* Database: MySQL, PostgreSQL
+* Tools: Git, GitHub, VS Code
+
+🌱 Currently Learning
+
+* Java
+* Backend architecture
+* Databases & APIs
+* Fullstack project development
+* Ai/Ml engineering
+
+
+💡 Interests
+
+* Ai/Ml
+* Software Engineering
+* Open Source
+* Building real-world projects
+
+📌 Goals
+
+* Become industry-ready in Fullstack Development
+* Contribute to impactful projects
+* Grow into AI/ML and scalable backend systems
+
+⚡ Fun Fact
+
+I enjoy turning ideas into functional products and learning by building.
+
+⸻

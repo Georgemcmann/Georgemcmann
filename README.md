@@ -11,7 +11,7 @@ Fullstack developer in progress — building across frontend and backend with a 
 
 🌱 Currently Learning
 
-* Java
+* Python and it's ecosystem
 * Backend architecture
 * Databases & APIs
 * Fullstack project development
